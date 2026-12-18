@@ -25,4 +25,4 @@ Python, pandas, seaborn, matplotlib, Jupyter.
 
 ## Author
 
-Steven Goncalves, data scientist. Portfolio: [srgportfol.io](https://srgportfol.io).
+Steven Gonçalves, data scientist. Portfolio: [srgportfol.io](https://srgportfol.io).
